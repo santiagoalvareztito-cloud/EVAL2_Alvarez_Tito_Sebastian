@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Digital | UNIVALLE</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor">
+      <p class="etiqueta">PROGRAMACIÓN WEB I · UNIVALLE</p>
+      <h1>Agenda de talleres digitales</h1>
+      <p>Proyecto para practicar Git y GitHub.</p>
+      <p class="autor">Estudiante: <strong id="estudiante">Sebastián Santiago Álvarez Tito</strong></p>
+    </div>
+  </header>
+  <main class="contenedor">
+    <section aria-labelledby="titulo-talleres">
+      <h2 id="titulo-talleres">Talleres disponibles</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <span class="numero">01</span>
+          <h3>Diseño de interfaces</h3>
+          <p>Aplicación de principios UX y UI.</p>
+        </article>
+        <article class="tarjeta">
+          <span class="numero">02</span>
+          <h3>Sitios web adaptables</h3>
+          <p>HTML y CSS para distintos dispositivos.</p>
+        </article>
+      </div>
+    </section>
+    <section class="panel" aria-labelledby="titulo-interaccion">
+      <h2 id="titulo-interaccion">Prueba de JavaScript</h2>
+      <p id="mensaje">Presiona el botón para comprobar el funcionamiento.</p>
+      <button type="button" id="btnProbar">Probar interacción</button>
+      <p>Interacciones realizadas: <strong id="contador">0</strong></p>
+    </section>
+    <p id="estado">Pendiente de publicar en GitHub.</p>
+  </main>
+  <footer class="pie">UNIVALLE · Programación Web I · Evaluación de GitHub</footer>
+</body>
+</html>
